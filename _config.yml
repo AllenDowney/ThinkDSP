@@ -1,4 +1,5 @@
 theme: jekyll-theme-minimal
+url: "https://allendowney.github.io"  # so jekyll-sitemap writes https URLs
 
 plugins:
   - jekyll-sitemap
