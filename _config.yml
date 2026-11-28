@@ -1,1 +1,25 @@
 theme: jekyll-theme-minimal
+
+plugins:
+  - jekyll-sitemap
+
+# The sitemap lists the landing page (README), code/README.md and the
+# first-edition PDF; everything else under book/ and soln/ (figure PDFs,
+# LaTeX HTML fragments) and the maintainer notes stay out.
+defaults:
+  - scope:
+      path: "book"
+    values:
+      sitemap: false
+  - scope:
+      path: "book/thinkdsp.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "soln"
+    values:
+      sitemap: false
+  - scope:
+      path: "PUBLISHING.md"
+    values:
+      sitemap: false

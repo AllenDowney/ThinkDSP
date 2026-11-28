@@ -1,14 +1,14 @@
 # ThinkDSP
 
+> **A second edition is in progress.** You can read the draft, free online, at [allendowney.github.io/ThinkDSP2](https://allendowney.github.io/ThinkDSP2/). This repository has the first edition (PDF, EPUB and chapter notebooks) and the `think-dsp` Python package.
+
 *Think DSP* is an introduction to Digital Signal Processing in Python.
 
-[Order *Think DSP* from Amazon.com](http://amzn.to/1naaUCN).
+Order the printed first edition of *Think DSP* from [Bookshop.org](https://bookshop.org/a/98697/9781491938454) or [Amazon](https://amzn.to/1naaUCN) (affiliate links).
 
 [Download the first edition in PDF](https://github.com/AllenDowney/ThinkDSP/raw/master/book/thinkdsp.pdf).
 
 [Download the first edition in EPUB](https://github.com/AllenDowney/ThinkDSP/raw/master/book/thinkdsp.epub).
-
-[Read the second edition draft in HTML](https://allendowney.github.io/ThinkDSP2/index.html).
 
 The premise of this book (and the other books in the Think X series) is that if you know how to program, you can use that skill to learn other things. I am writing this book because I think the conventional approach to digital signal processing is backward: most books (and the classes that use them) present the material bottom-up, starting with mathematical abstractions like phasors.
 
@@ -34,6 +34,18 @@ Think DSP is a Free Book. It is available under the [Creative Commons Attributio
 
 If you have the published first edition and are looking for the supporting materials, you probably want [ThinkDSP](https://github.com/AllenDowney/ThinkDSP).
 If you are just getting started and you want the most current version, you might want [ThinkDSP2](https://github.com/AllenDowney/ThinkDSP2).
+
+## Reading the printed book?
+
+The printed book (and the PDF and EPUB) was written for an earlier layout of this repository, so a few things have moved.
+
+* **Notebook links in the book.** The short links at the start of each chapter, `tinyurl.com/thinkdsp01` through `tinyurl.com/thinkdsp11`, open the notebooks as they were when the book was published, with their plots and sounds, on nbviewer. If nbviewer is unavailable, the same notebooks are in the [`code/`](code/) folder here. Those copies are for reading; they don't run on current versions of Python libraries.
+
+* **Running the code.** The book says the notebooks are in a folder called `code`. The versions you can run, updated for current Python, NumPy and SciPy, are now in [`nb/`](nb/), with solutions in files like `chap01soln.ipynb`. The easiest way to run them is in Colab (see [Running the code](#running-the-code) below), which needs no installation. The Binder link in the Preface no longer works. The code needs Python 3; Python 2 is no longer supported.
+
+* **Sound files and data.** The sound files and datasets the book uses are in [`data/`](data/). When you run a notebook, it downloads the files it needs, so you don't have to copy them yourself. Two examples differ from the book. In Chapter 8, the book reads Bitcoin prices from `coindesk-bpi-USD-close.csv`, which isn't in the repository; the Chapter 8 notebook uses Facebook stock prices (`FB_2.csv`) instead. In Chapter 10, the gunshot recording is `180960__kleeb__gunshot.wav`, not `gunshots.wav`.
+
+* **The original code.** If you want the repository exactly as it was for the first edition, with the original `code/` folder, `thinkdsp.py` and sound files, it is on the [`edition-1`](https://github.com/AllenDowney/ThinkDSP/tree/edition-1) branch.
 
 
 ## Running the code
