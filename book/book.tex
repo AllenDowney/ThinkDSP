@@ -40,7 +40,10 @@
 
 \newcommand{\thetitle}{Think DSP}
 \newcommand{\thesubtitle}{Digital Signal Processing in Python}
-\newcommand{\theversion}{1.1.5}
+\newcommand{\theversion}{1.1.6}
+
+% Short links: greenteapress.com/dsp1/N (catalog in links.csv; see shortlinks.py)
+\newcommand{\shortlink}[1]{\href{https://greenteapress.com/dsp1/#1}{\nolinkurl{greenteapress.com/dsp1/#1}}}
 
 % these styles get translated in CSS for the HTML version
 \newstyle{a:link}{color:black;}
@@ -381,25 +384,23 @@ $ conda install jupyter
 When you start the server, it should launch your default web browser
 or create a new tab in an open browser window.
 
-\item[Run Jupyter on Binder]
+\item[Run Jupyter on Colab]
 
-Binder is a service that runs Jupyter in a virtual machine.  If you
-follow this link, \url{http://mybinder.org/repo/AllenDowney/ThinkDSP},
-you should get a Jupyter home page with the notebooks for this book
-and the supporting data and scripts.
+Google Colab is a service that runs Jupyter notebooks in your browser,
+with nothing to install.  The repository's README, at \shortlink{12},
+has links that open the notebook for each chapter in Colab, updated
+to work with current versions of Python and its libraries.
 
-You can run the scripts and modify them to run your own code, but the
-virtual machine you run in is temporary.  Any changes you make will
-disappear, along with the virtual machine, if you leave it idle for
-more than about an hour.
+You can run the code and modify it, but the virtual machine you run
+in is temporary.  If you want to keep your changes, save a copy of
+the notebook in your Google Drive.
 
-\item[View notebooks on nbviewer]
+\item[View notebooks online]
 
 When we refer to notebooks later in the book, we will provide links to
-nbviewer, which provides a static view of the code and results.  You
-can use these links to read the notebooks and listen to the examples,
-but you won't be able to modify or run the code, or use the
-interactive widgets.
+a static view of the code and results.  You can use these links to
+read the notebooks, but you won't be able to modify or run the code,
+listen to the examples, or use the interactive widgets.
 
 \end{description}
 
@@ -543,7 +544,7 @@ But we start with simple one-dimensional sound.
 
 The code for this chapter is in {\tt chap01.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp01}.
+You can also view it at \shortlink{1}.
 
 
 \section{Periodic signals}
@@ -1051,7 +1052,7 @@ Solutions to these exercises are in {\tt chap01soln.ipynb}.
 \begin{exercise}
 If you have Jupyter, load {\tt chap01.ipynb}, read through it, and run
 the examples.  You can also view this notebook at
-\url{http://tinyurl.com/thinkdsp01}.
+\shortlink{1}.
 \end{exercise}
 
 
@@ -1099,7 +1100,7 @@ the Spectrum class works.
 
 The code for this chapter is in {\tt chap02.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp02}.
+You can also view it at \shortlink{2}.
 
 
 \section{Triangle waves}
@@ -1460,7 +1461,7 @@ Solutions to these exercises are in {\tt chap02soln.ipynb}.
 
 \begin{exercise}
 If you use Jupyter, load {\tt chap02.ipynb} and try out the examples.
-You can also view the notebook at \url{http://tinyurl.com/thinkdsp02}.
+You can also view the notebook at \shortlink{2}.
 \end{exercise}
 
 \begin{exercise}
@@ -1560,7 +1561,7 @@ non-periodic signals.
 
 The code for this chapter is in {\tt chap03.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp03}.
+You can also view it at \shortlink{3}.
 
 
 \section{Linear chirp}
@@ -2060,7 +2061,7 @@ Solutions to these exercises are in {\tt chap03soln.ipynb}.
 \begin{exercise}
 Run and listen to the examples in {\tt chap03.ipynb}, which is
 in the repository for this book, and also available at
-\url{http://tinyurl.com/thinkdsp03}.
+\shortlink{3}.
 
 In the leakage example, try replacing the Hamming window with one of
 the other windows provided by NumPy, and see what effect they have on
@@ -2148,7 +2149,7 @@ This chapter is about the second kind.
 
 The code for this chapter is in {\tt chap04.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp04}.
+You can also view it at \shortlink{4}.
 
 
 \section{Uncorrelated noise}
@@ -2708,7 +2709,7 @@ for signal analysis.
 
 The code for this chapter is in {\tt chap05.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp05}.
+You can also view it at \shortlink{5}.
 
 
 \section{Correlation}
@@ -3259,7 +3260,7 @@ Here are the steps to get there:
 The code for this chapter is in {\tt
   chap06.ipynb} which is in the repository for this book (see
 Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp06}.
+You can also view it at \shortlink{6}.
 
 
 \section{Synthesis}
@@ -3857,7 +3858,7 @@ same progression as in Chapter~\ref{dct}:
 
 The code for this chapter is in {\tt chap07.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp07}.
+You can also view it at \shortlink{7}.
 
 
 \section{Complex exponentials}
@@ -4600,7 +4601,7 @@ we'll go from there.
 
 The code for this chapter is in {\tt chap08.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp08}.
+You can also view it at \shortlink{8}.
 
 
 \section{Smoothing}
@@ -5168,7 +5169,7 @@ sum operation, which approximates integration.
 
 The code for this chapter is in {\tt chap09.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp09}.
+You can also view it at \shortlink{9}.
 
 
 \section{Finite differences}
@@ -5720,7 +5721,7 @@ of linear, time-invariant systems (which I'll define soon).
 
 The code for this chapter is in {\tt chap10.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp10}.
+You can also view it at \shortlink{10}.
 
 
 
@@ -5932,8 +5933,7 @@ the room where the gun was fired, then use the impulse response
 to simulate the effect of that room on a violin recording.
 
 This example is in {\tt chap10.ipynb}, which is in the repository
-for this book; you can also view it, and listen to the examples,
-at \url{http://tinyurl.com/thinkdsp10}.
+for this book; you can also view it at \shortlink{10}.
 
 Here's the gunshot:
 
@@ -6366,7 +6366,7 @@ turns out to be useful for understanding the Sampling Theorem.
 
 The code for this chapter is in {\tt chap11.ipynb}, which is in the
 repository for this book (see Section~\ref{code}).
-You can also view it at \url{http://tinyurl.com/thinkdsp11}.
+You can also view it at \shortlink{11}.
 
 
 \section{Convolution with impulses}
