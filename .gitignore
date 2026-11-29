@@ -42,6 +42,8 @@ poetry.lock
 
 # Local scratch audio (tracked sample wavs stay tracked)
 *.wav
+# ...except the shared sound files, which nb/ notebooks download from master/data/
+!data/*.wav
 
 # Frozen first-edition Hevea HTML pulled from GTP (not make hevea's html/)
 book/html-1e-archive/
